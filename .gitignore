@@ -1,0 +1,31 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environments
+.venv/
+venv/
+.env
+.envrc
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Tools cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Project data placeholders
+/input_pdfs/*
+!/input_pdfs/.keep
+/output_markdowns/*
+!/output_markdowns/.keep
